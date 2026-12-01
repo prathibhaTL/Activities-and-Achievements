@@ -57,3 +57,12 @@
 - **Specialization:** Data Analytics with AI
 - **Evidence:** `./assets/programs/ibmskillsbuild.pdf`
 - **Description:** Completed the AICTE | IBM SkillsBuild Academic Internship in Data Analytics with AI, gaining exposure to AI concepts and their applications in data analytics.
+
+
+### 4. Cogent Web Services | Software Testing Internship
+
+- **Organization:** Cogent Web Services
+- **Type:** Software Testing Internship
+- **Specialization:** Software Testing / Quality Assurance
+- **Certificate:** [View Certificate](https://github.com/prathibhaTL/Activities-and-Achievements/blob/main/assets/programs/software%20testing%20intern%20.pdf)
+- **Description:** Completed a Software Testing Internship at Cogent Web Services, gaining exposure to software testing methodologies, defect identification, test documentation, and quality assurance processes.
